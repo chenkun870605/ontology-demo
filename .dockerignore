@@ -1,0 +1,8 @@
+node_modules
+dist
+__pycache__
+*.pyc
+.git
+.gitignore
+server/ontology.db
+server/__pycache__
